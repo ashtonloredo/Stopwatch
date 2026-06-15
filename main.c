@@ -9,8 +9,13 @@ int main() {
     int seconds; 
     scanf("%d", &seconds);
 
+    if (seconds <= 0) {
+        printf("Please enter a positive number.\n");
+        return 1;
+    }
+
     stopwatch(seconds);
-    printf("Stopwatch has finalized.\n");
+    printf("0\nStopwatch has finalized.\n");
 
     return 0;
     }
