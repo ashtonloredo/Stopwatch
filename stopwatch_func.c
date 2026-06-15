@@ -5,8 +5,7 @@
 #include "stopwatch_func.h"
 
 void stopwatch(int time) {
-    int i = 0;
-    while (i != time) {
+    while (time > 0) {
         printf("%d\n", time);
         time--;
         sleep(1);
